@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205770832455",
+    "project_id": "parkpal1-48ca1",
+    "storage_bucket": "parkpal1-48ca1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205770832455:android:f1d2375cb8141251664f62",
+        "android_client_info": {
+          "package_name": "com.example.parkpal1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI1qZ3lgRFO3Fi8P_sv1KCt2hFM54KgFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

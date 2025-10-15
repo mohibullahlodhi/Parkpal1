@@ -1,0 +1,40 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin" // Flutter plugin must come after Android & Kotlin
+    id "com.google.gms.google-services"    // Firebase plugin
+}
+
+android {
+    namespace = "com.example.parkpal1"
+    compileSdk = 35 // Use 34 for maximum compatibility. 35 is fine if you verified it works.
+
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    defaultConfig {
+        applicationId = "com.example.parkpal1"
+        minSdk = 23
+        targetSdk = 34
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug // Update if you add release signing config
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
